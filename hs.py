@@ -59,7 +59,7 @@ def show_main_page():
   
   tab1, tab2, tab3, tab4, tab5, tab6, tab7 = st.tabs(['수학','물리학','화학','생명과학','지구과학','문과 과목','임시시간표'])
   
-  st.info("**[공지사항]** 여러분의 화학 반응의 세계, 공통국어2, 통합사회2 과목을 응원합니다.")
+  st.info("**[공지사항]** 여러분의 대수, 생물의 유전 과목을 응원합니다.")
   
   col_left, col_right1, col_right2 = st.columns([8,3,5])
 
@@ -145,14 +145,8 @@ def show_main_page():
   with tabd:
     with st.expander('**대수** | 11. 사인 법칙과 코사인 법칙 ~ 16. 수학적 귀납법 + 학습지'):
       st.caption("미포함: 삼각함수의 미분, 역삼각함수, 구면삼각형, 행렬 연계")
-    with st.expander('**화학 반응의 세계** | 11. 산화 환원 ~ 15. 유기화학3'):
-      st.caption("-")
     with st.expander('**생물의 유전** | 원핵생물의 전사 조절(21p) ~ 3. 생명공학기술'):
       st.caption("- 출제 경항  \nPPT 개념 및 예제  \n해당 범위의 올해 수능특강 생명과학2 3점 문제  \n연습문제(2)  \n- 객관식 13문항(50점), 서술형 6문항(50점)  \n*객관식 난이도 낮음")
-    with st.expander('**공통국어2** | 교과서 3단원 ~ 5단원'):
-      st.caption("4단원: 1-21  \nUP: 22-24  \n논증: 26-28  \n협상: 29-33")
-    with st.expander('**통합사회2** | III 시장경제와 지속가능발전 3. 금융 자산과 금융 관리 ~ V. 미래와 지속가능한 삶'):
-      st.caption("서술형 3문항, 객관식 20문항")
  
   
   text, _, button = st.columns([2, 7, 2])

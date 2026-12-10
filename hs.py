@@ -99,6 +99,7 @@ def show_main_page():
       biology = random.choice(biology_list)
       st.caption(f"캡션: {biology}")  
       st.link_button("생명과학 정리_HS", "https://docs.google.com/document/d/1D6qrxYU7jllv5jtnFGlxYAbMLa0rDQgcxoGWZU5P-pE/edit?usp=sharing", use_container_width=True)
+      st.link_button("유전 벼락치기_HS", "https://docs.google.com/document/d/11MD9Z4I5JFM-jIYvVXeZOCIc9UqTYXj5zqvGomedUJg/edit?usp=sharing", use_container_width=True)
       st.link_button("생물의 유전 '조건 X'문제", "https://docs.google.com/document/d/1re8tg8GgR0f39a1YsslOEHRyS_RaBKt93kwJ-D1uTHM/edit?usp=sharing", use_container_width=True)
   with tab5:
     with st.container(border=True, height=170):
